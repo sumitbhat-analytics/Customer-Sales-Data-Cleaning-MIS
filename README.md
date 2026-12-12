@@ -1,28 +1,18 @@
-# 📊 Customer Sales Data Cleaning & MIS Report
+# Customer Sales Data Cleaning & MIS Report (Excel)
 
-An end-to-end **Data Cleaning and Management Information System (MIS) Reporting** project built in Microsoft Excel. This project transforms raw, unformatted customer transaction records (1,000+ rows) into clean, structured data and executive-level summary analytics.
+## 📌 Project Overview
+An end-to-end Excel data cleaning and reporting project covering 1,000+ raw customer rows, structured into a clean master table and management summary.
 
----
+## 🚀 Key Formulas & Techniques
+* **Text Formatting:** Combined separate name columns into a single field using `TEXTJOIN` and `CONCAT`.
+* **Domain Parsing:** Separated email providers using `RIGHT`, `FIND`, and `LEN` functions for segment tracking.
+* **Customer Grouping:** Classified buyers into VIP (orders ≥ 10,000) and Regular tiers using nested `IF` logic.
+* **Pivot Reporting:** Built summary views tracking 3,217,373 in total sales across gender and volume segments.
 
-## 🖼️ Project Preview
-![MIS Summary Preview](MIS_Summary_Preview.png)
+## 🖼️ Project Previews
 
----
+### 1. Executive MIS Summary
+![MIS Summary](MIS_Summary_Preview.png)
 
-## 🚀 Key Tasks & Excel Techniques Used
-
-* **Data Standardization & Text Manipulation:** Merged separate `first_name` and `last_name` columns into a standardized `Full_Name` field using `TEXTJOIN` / `CONCAT` formulas.
-* **Email Domain Extraction:** Extracted corporate and personal email providers (`Email_Domain`) using dynamic text functions (`RIGHT`, `FIND`, `LEN`) for customer segmentation.
-* **Automated Customer Tiering (Conditional Logic):** Categorized 1,000+ customers into **VIP Customers** (Orders ≥ 10,000) and **Regular Customers** using nested `IF` logic.
-* **MIS Summary & Pivot Table Analytics:** Built a dynamic summary report analyzing total revenue (**3,217,373** Grand Total) segmented by customer gender and order volume.
-
----
-
-## 📂 Files Included
-* **`Customer_Sales_MIS_Report.xlsx`** — Complete Excel workbook containing the Raw Data, Cleaned Master Sheet, and MIS Pivot Summary.
-* **`MIS_Summary_Preview.png`** — Visual snapshot of the final MIS summary report.
-
----
-
-## 💼 Freelance Services Offered
-Need help cleaning messy spreadsheets, automating reports, or building Excel dashboards? Feel free to connect via my Fiverr or Upwork profile listed in my bio!
+### 2. Standardized Master Data
+![Cleaned Data](Cleaned_Data_Preview.png)
